@@ -1,5 +1,7 @@
 # LinkedIn 15K operating plan
 
+**Current Codex comment workflow, 29 November:** Keep the existing daytime review windows and caps for finding relevant threads, checking duplicates, and drafting optional comments. A human submits any selected comment or reply directly on LinkedIn. LinkedIn’s [published guidance](https://news.linkedin.com/2026/authentic-content-and-conversations) prohibits automated comment submission through third-party tools and says it can restrict account access. This is a platform rule check, not a warning on Kuber’s account. Earlier instructions below to automate Comment or Reply actions are superseded for Codex. The feed, newsletter, analytics and manager ownership arrangements do not change.
+
 **Owner:** Codex, with the social manager operating the approved calendar  
 **Baseline:** 8,363 followers on 28 August 2026  
 **Target:** 15,000 relevant followers by 31 December 2026  
