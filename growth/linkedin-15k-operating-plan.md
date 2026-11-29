@@ -607,3 +607,11 @@ Existing12:30 window completed with3external/0own replies; actual day6external/1
 ### 27 November afternoon execution
 
 Two qualified external comments verified in Engagement291–292; no own reply. Actual day8external/1own (3morning+3midday+2afternoon external). Salary-transparency candidate dropped because identical captions surfaced under multiple profile activity IDs and the exact intended item was ambiguous; no preparation/publication. Both unused morning/afternoon slots expire; no carry or evening external batch. Daily10,683 stays fixed. Next17:30run completes Friday scoreboards/account7d once each and waits for Thursday's first24h after17:36. Existing post checkpoints, Note completion, publisher ownership, content holds and separate email credential gate remain unchanged.
+
+## 29 November Sunday audit and 30 November–5 December proposal
+
+Full evidence, 72-post review, 17-creator sample, five exact drafts and action-time handoff: `growth/sunday-audit-2026-11-29.md`.
+
+Fixed Sunday daily total 10,726; +217 between Sunday endpoints, 4,274 remaining (~935/week). Account week 23–29 Nov UTC partial final day: 5,390 unique reached, 9,630 impressions, 70% out of network. Three current post snapshots: 1,898 summed reach, 11 profiles, zero follows. Friday and Saturday stayed held. Keep first-person field notes and concrete operating decisions. Repeatable relevant reach is the main constraint; shareability and follow conversion need development. No single variable or causal winner established.
+
+Proposed only: retain Monday handoff and Tuesday promotion copy; rebuild Thursday as a 3-page hypothetical native case, Friday as a verified leadership field note, and Saturday as a human observation at 18:30 Sydney. Codex creative Mon/Thu; Tanya creative Tue/Fri/Sat and publisher all five. Hold Wednesday standalone feed. Maintain existing timing and creative evidence floors. Exact handoff awaits Kuber's Sunday action-time approval, followed by publisher queue, native preview, photo and coverage reconciliation. No public execution from research alone.
