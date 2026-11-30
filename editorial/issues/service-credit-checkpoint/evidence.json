@@ -1,0 +1,52 @@
+[
+  {
+    "id": "E01",
+    "claim": "The support guide calls for a technical request during the incident and a separate compensation request by the 15th of the next month, by an eligible role for covered production apps.",
+    "source_title": "Service Level Agreement for Atlassian cloud apps",
+    "url": "https://support.atlassian.com/subscriptions-and-billing/docs/service-level-agreement-for-atlassian-cloud-products/",
+    "publisher": "Atlassian Support",
+    "source_type": "primary",
+    "accessed_at": "2026-11-30",
+    "notes": "The 30 November and 16 December scenario is fictional. Eligibility, coverage and credit amounts are not guaranteed."
+  },
+  {
+    "id": "E02",
+    "claim": "The published SLA states the claim window, provider validation, treatment as a future credit and the reseller process.",
+    "source_title": "Atlassian Service Level Agreement",
+    "url": "https://www.atlassian.com/legal/sla",
+    "publisher": "Atlassian",
+    "source_type": "primary",
+    "accessed_at": "2026-11-30",
+    "notes": "Section 2 and the eligible-product appendix. Apply actual agreement rather than assuming public terms govern all customers."
+  },
+  {
+    "id": "E03",
+    "claim": "Slack disclosed approximately US$8.2 million in credits it provided to paid customers for availability issues affecting certain organisations during the quarter ended 31 July 2019.",
+    "source_title": "Slack Technologies, Inc. Form 10-Q for the quarter ended 31 October 2019",
+    "url": "https://www.sec.gov/Archives/edgar/data/1764925/000176492519000482/a10311910-q.htm",
+    "publisher": "Slack Technologies, Inc. via SEC EDGAR",
+    "source_type": "primary",
+    "accessed_at": "2026-11-30",
+    "notes": "Risk Factors. Historical aggregate for one provider and period. No inference about who initiated claims, a single outage, revenue loss, or present policy."
+  },
+  {
+    "id": "E04",
+    "claim": "The published Amazon EC2 SLA specifies a claim deadline at the end of the second billing cycle following the incident.",
+    "source_title": "Amazon Compute Service Level Agreement",
+    "url": "https://aws.amazon.com/compute/sla/",
+    "publisher": "Amazon Web Services",
+    "source_type": "primary",
+    "accessed_at": "2026-11-30",
+    "notes": "Credit Request and Payment Procedures. Applies subject to eligibility, evidence and exclusions in the published terms."
+  },
+  {
+    "id": "E05",
+    "claim": "Vorboss's January 2024 guarantee describes a provider-led effort to identify qualifying outages and issue credits alongside a customer claims process.",
+    "source_title": "Vorboss Service Guarantee, January 2024",
+    "url": "https://vorboss.com/legal/service-guarantee-0124",
+    "publisher": "Vorboss",
+    "source_type": "primary",
+    "accessed_at": "2026-11-30",
+    "notes": "Sections 4.2–4.5, version specific. This is a real precedent for proactive handling. No assertion about execution or current terms for all orders."
+  }
+]

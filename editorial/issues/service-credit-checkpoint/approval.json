@@ -1,0 +1,16 @@
+{
+  "status": "approved",
+  "human_reviewed": false,
+  "prepared_by": "Codex",
+  "approved_by": "Codex executing Kuber Sethi’s explicit release approval",
+  "approved_at": "2026-11-30T01:08:04.158Z",
+  "basis": "Kuber replied “go ahead” to the reviewable website issue and subscriber email proposal in this chat on 30 November 2026. This records release authorisation for the 1 December issue.",
+  "website_release_at": "2026-12-01T18:00:00+11:00",
+  "subscriber_email": {
+    "authorised": true,
+    "send_once": true,
+    "subject": "Would you tell a customer they might be owed a credit?",
+    "preheader": "The outage is over. The customer may still have a filing deadline.",
+    "condition": "Public website/PDF and all independent release gates pass. Use the existing per-recipient ledger for eligible unsent subscribers."
+  }
+}
