@@ -1,0 +1,72 @@
+{
+  "title": "The Service Credit Checkpoint",
+  "subtitle": "Keep the customer’s filing window visible after an incident",
+  "layout": "compact_one_page",
+  "assessment_mode": "decision_record",
+  "intro_text": "Use for one potentially affected account. Check in-incident requirements as soon as impact is known.",
+  "sections": [
+    {
+      "title": "Confirm what happened",
+      "instruction": "Support records the incident, affected service, timeframe and confirmed account impact. Check for filing requirements that start during the incident.",
+      "headers": [
+        "Incident / account impact",
+        "Evidence / Support owner"
+      ],
+      "rows": [
+        [
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "title": "Verify the route and cutoff",
+      "instruction": "Ask the contract owner who files, where, what evidence is needed and when. Check the plan and purchase channel. Escalate unclear terms promptly.",
+      "headers": [
+        "Terms / route / who files",
+        "Cutoff / zone / requirements"
+      ],
+      "rows": [
+        [
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "title": "Notify and record what happens next",
+      "instruction": "Use approved wording with the authorised customer contact. Record who was told, who reviews the credit and when the customer gets an update.",
+      "headers": [
+        "Recipient / sent at",
+        "Review owner / next check"
+      ],
+      "rows": [
+        [
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "example": {
+    "heading": "Example: the filing window is still open",
+    "label": "Fictional example. The dates are specific to this example.",
+    "headers": [
+      "Known fact",
+      "Verified route",
+      "Next action"
+    ],
+    "rows": [
+      [
+        "Service restored. Support ticket filed.",
+        "Customer admin files separately by 15 Dec.",
+        "CS sends the route today. Billing reviews."
+      ]
+    ],
+    "interpretation": "A support ticket and a compensation request can be different steps."
+  },
+  "prompt": "Incident and confirmed impact [ ]\nWho files / where / cutoff [ ]\nWho was notified and when [ ]\nReview owner / next check [ ]",
+  "next_action": "Record notice sent, provider action owned, no applicable route, or urgent review with a next check. The review determines eligibility.",
+  "methodology": "Use the terms that govern this account. Bounded sources and the fictional scenario are explained in the article.",
+  "article_url": "https://churnisdead.com/newsletter/service-credit-checkpoint"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Your Customer Might Be Owed a Credit. Would You Tell Them?",
+  "slug": "service-credit-checkpoint",
+  "excerpt": "An outage can be over while the customer still has a deadline. The vendor’s CSM should make sure the right person knows how to act before time runs out.",
+  "category": "Commercial Mechanics",
+  "theme": "service_credit_disclosure",
+  "format": "operating_system",
+  "primary_goal": "Make sure customers with an applicable claim route receive the verified filing details before the cutoff.",
+  "primary_cta": "Run the Service Credit Checkpoint on one recent incident with a potentially open credit question.",
+  "read_time": "7 min read",
+  "published_date": "2026-12-01T07:00:00+00:00",
+  "pdf_filename": "Service_Credit_Checkpoint_ChurnIsDead.pdf",
+  "playbook_title": "The Service Credit Checkpoint",
+  "playbook_description": "A one-page record for checking which service credit process applies, who acts and when the customer needs to hear.",
+  "subject_variants": [
+    {
+      "label": "primary",
+      "content_mode": "full",
+      "subject": "Would you tell a customer they might be owed a credit?",
+      "preheader": "The outage is over. The customer may still have a filing deadline."
+    }
+  ]
+}
