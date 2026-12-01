@@ -6,8 +6,16 @@
     <description>Weekly CS frameworks for enterprise Customer Success leaders. Hard truths, tactical plays, and downloadable playbooks.</description>
     <language>en</language>
     <managingEditor>kuber@churnisdead.com (Kuber Sethi)</managingEditor>
-    <lastBuildDate>Mon, 30 Nov 2026 01:10:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:10:34 +0000</lastBuildDate>
     <atom:link href="https://churnisdead.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Your Customer Might Be Owed a Credit. Would You Tell Them?</title>
+      <link>https://churnisdead.com/newsletter/service-credit-checkpoint</link>
+      <guid isPermaLink="true">https://churnisdead.com/newsletter/service-credit-checkpoint</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 +0000</pubDate>
+      <description>An outage can be over while the customer still has a deadline. The vendor’s CSM should make sure the right person knows how to act before time runs out.</description>
+      <category>Commercial Mechanics</category>
+    </item>
     <item>
       <title>The Customer Bought Less. Rewrite the Plan.</title>
       <link>https://churnisdead.com/newsletter/downsell-plan-reset</link>
@@ -159,14 +167,6 @@
       <pubDate>Tue, 30 Jun 2026 08:00:00 +0000</pubDate>
       <description>You bought a CS platform to operationalize your strategy. Instead it operationalized the vendor's. Here's how to find out which decisions you never actually made.</description>
       <category>Operations</category>
-    </item>
-    <item>
-      <title>The Expansion Recession Is Here. Stop Calling It a Retention Problem.</title>
-      <link>https://churnisdead.com/newsletter/expansion-recession-not-retention-problem</link>
-      <guid isPermaLink="true">https://churnisdead.com/newsletter/expansion-recession-not-retention-problem</guid>
-      <pubDate>Tue, 23 Jun 2026 08:00:00 +0000</pubDate>
-      <description>When gross retention holds but net retention falls, the problem isn't churn. It's an expansion ceiling set by pricing and roadmap. Here's how to decompose your NRR before leadership blames you for it.</description>
-      <category>Revenue</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,14 @@
 [
   {
+    "id": "static-service-credit-checkpoint",
+    "title": "Your Customer Might Be Owed a Credit. Would You Tell Them?",
+    "slug": "service-credit-checkpoint",
+    "excerpt": "An outage can be over while the customer still has a deadline. The vendor’s CSM should make sure the right person knows how to act before time runs out.",
+    "published_date": "2026-12-01T07:00:00+00:00",
+    "read_time": "7 min read",
+    "category": "Commercial Mechanics"
+  },
+  {
     "id": "static-downsell-plan-reset",
     "title": "The Customer Bought Less. Rewrite the Plan.",
     "slug": "downsell-plan-reset",

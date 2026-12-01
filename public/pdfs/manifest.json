@@ -310,6 +310,16 @@
     "published_date": "2026-11-17T07:00:00+00:00"
   },
   {
+    "id": "pdf-service_credit_checkpoint_churnisdead",
+    "title": "The Service Credit Checkpoint",
+    "description": "A one-page record for checking which service credit process applies, who acts and when the customer needs to hear.",
+    "pdf_path": "/pdfs/Service_Credit_Checkpoint_ChurnIsDead.pdf",
+    "notion_link": null,
+    "newsletter_slug": "service-credit-checkpoint",
+    "newsletter_title": "Your Customer Might Be Owed a Credit. Would You Tell Them?",
+    "published_date": "2026-12-01T07:00:00+00:00"
+  },
+  {
     "id": "pdf-signal_vs_noise_audit_churnisdead",
     "title": "Signal vs Noise Audit",
     "description": "Download the Signal vs Noise Audit worksheet from the Churn Is Dead archive.",
