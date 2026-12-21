@@ -1,5 +1,9 @@
 # Churn Is Dead agent coordination
 
+## 21 December 2026 · Holiday reply test
+
+Codex owns the 22 December holiday-reply-test issue, worksheet, gated subscriber email and native Churn Is Dead LinkedIn edition under Kuber’s request. Website target 18:00 Sydney. Verify delivery and live resources independently. Check Scheduled Articles and published editions before any native publication. Tanya retains the existing feed calendar.
+
 ## 4 November 2026, afternoon: review complete; Dan comment approval pending
 
 Codex completed the bounded15:30 review and owns only the exact unsent Dan Rees candidate in Engagement List220 until approval/skip. No new public contribution. The window covered: inspect substantive own-post replies first, then prepare up to three relevant external comments after current-thread and shared-log duplicate checks. Actual today already two external comments and one own reply; no carried capacity. New champion-change newsletter released earlier today and321recipients accepted; no resend or native replacement. Email outcome read15:31Sydney unchanged317delivered/3bounced/1awaiting final event,0complaints,0eligible unsent. Fresh maina6586f5; only old draft PRs200/204. Host and Sydney both AEDT UTC+11; trigger15:30:54Sydney, no timing adjustment.

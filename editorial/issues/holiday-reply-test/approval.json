@@ -1,0 +1,16 @@
+{
+  "status": "approved",
+  "human_reviewed": false,
+  "approved_by": "Codex under Kuber Sethi’s delegated editorial and release instruction",
+  "approved_at": "2026-12-21T00:14:49Z",
+  "basis": "On 21 December Kuber requested tomorrow’s subscriber newsletter and a LinkedIn newsletter on the same holiday theme. Codex selected the topic and copy under delegation. The website is the canonical prerequisite for both. Existing delivery and deployment controls apply.",
+  "prepared_by": "Codex",
+  "website_release_at": "2026-12-22T18:00:00+11:00",
+  "subscriber_email": {
+    "authorised": true,
+    "send_once": true,
+    "subject": "Who’s reading the replies over Christmas?",
+    "preheader": "Before you log off, reply to one of your own automated emails and see where it goes.",
+    "condition": "Only after live verification and all prior-issue, preview, credential, suppression, signature and sender gates pass. Use the existing recipient ledger."
+  }
+}

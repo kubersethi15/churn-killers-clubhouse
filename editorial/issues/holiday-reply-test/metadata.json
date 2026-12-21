@@ -1,0 +1,23 @@
+{
+  "title": "“Just Reply” Is a Big Promise at Christmas",
+  "slug": "holiday-reply-test",
+  "excerpt": "A customer replies to your offer of help and gets your holiday auto-reply. Follow one message all the way to the person who can act on it.",
+  "category": "Customer Success Operations",
+  "theme": "holiday_reply_coverage",
+  "format": "operating_system",
+  "primary_goal": "Decide whether to keep, redirect or delay one automated invitation to reply over the holidays.",
+  "primary_cta": "Run the Holiday Reply Test on one customer email before taking leave.",
+  "read_time": "7 min read",
+  "published_date": "2026-12-22T07:00:00+00:00",
+  "pdf_filename": "Holiday_Reply_Test_ChurnIsDead.pdf",
+  "playbook_title": "The Holiday Reply Test",
+  "playbook_description": "A one-page test for following a customer reply over the break and deciding whether to send, redirect or wait.",
+  "subject_variants": [
+    {
+      "label": "primary",
+      "content_mode": "teaser",
+      "subject": "Who’s reading the replies over Christmas?",
+      "preheader": "Before you log off, reply to one of your own automated emails and see where it goes."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "E01",
+    "claim": "GitLab describes confirming availability and preparing context for coverage of accounts needing attention.",
+    "source_title": "CSM Paid Time Off",
+    "url": "https://handbook.gitlab.com/handbook/customer-experience/csm/pto/",
+    "publisher": "GitLab",
+    "source_type": "official_guidance",
+    "accessed_at": "2026-12-21",
+    "notes": "One company’s public handbook. The reply test is an editorial proposal."
+  },
+  {
+    "id": "E02",
+    "claim": "Actions affected by a workflow pause date may run on the next available date.",
+    "source_title": "Manage workflow settings",
+    "url": "https://knowledge.hubspot.com/workflows/manage-your-workflow-settings",
+    "publisher": "HubSpot",
+    "source_type": "official_guidance",
+    "accessed_at": "2026-12-21",
+    "notes": "Applies to the described HubSpot settings. Timing depends on other settings and the action type."
+  },
+  {
+    "id": "E03",
+    "claim": "HubSpot describes a connected inbox and reply address as conditions for its marketing reply tracking.",
+    "source_title": "Track replies to marketing emails sent to a connected inbox",
+    "url": "https://knowledge.hubspot.com/marketing-email/track-replies-to-marketing-emails-sent-from-your-connected-inbox",
+    "publisher": "HubSpot",
+    "source_type": "official_guidance",
+    "accessed_at": "2026-12-21",
+    "notes": "Tracking is distinct from delivery and human follow-up."
+  }
+]

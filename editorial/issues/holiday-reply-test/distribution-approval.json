@@ -1,0 +1,28 @@
+{
+  "email": {
+    "status": "approved",
+    "human_reviewed": false,
+    "approved_by": "Codex under Kuber Sethi’s delegated editorial and release instruction",
+    "approved_at": "2026-12-21T00:14:49Z",
+    "basis": "On 21 December Kuber requested tomorrow’s subscriber newsletter and a LinkedIn newsletter on the same holiday theme. Codex selected the topic and copy under delegation. The website is the canonical prerequisite for both. Existing delivery and deployment controls apply.",
+    "subject": "Who’s reading the replies over Christmas?",
+    "preheader": "Before you log off, reply to one of your own automated emails and see where it goes.",
+    "send_once": true,
+    "content_mode": "teaser",
+    "condition": "Subject to the independent email gates in approval.json."
+  },
+  "linkedin": {
+    "status": "approved",
+    "human_reviewed": false,
+    "approved_by": "Codex under Kuber Sethi’s delegated editorial and release instruction",
+    "approved_at": "2026-12-21T00:14:49Z",
+    "basis": "On 21 December Kuber requested tomorrow’s subscriber newsletter and a LinkedIn newsletter on the same holiday theme. Codex selected the topic and copy under delegation. The website is the canonical prerequisite for both. Existing delivery and deployment controls apply.",
+    "channel": "Churn Is Dead native newsletter",
+    "target_at": "2026-12-22T18:20:00+11:00",
+    "condition": "Verify live canonical and worksheet, identity and absence of any draft, queued or live duplicate before publication. No separate promotional feed post."
+  },
+  "medium": {
+    "status": "hold",
+    "basis": "Outside this release."
+  }
+}
