@@ -1,0 +1,72 @@
+{
+  "title": "The Holiday Reply Test",
+  "subtitle": "Follow one customer email before you go on leave",
+  "layout": "compact_one_page",
+  "assessment_mode": "decision_record",
+  "intro_text": "Use a test account and fictional details. Choose a routine email that asks someone to reply.",
+  "sections": [
+    {
+      "title": "Read the invitation",
+      "instruction": "What does the email ask the customer to do? Check the next send, time zone and expected response.",
+      "headers": [
+        "Message and request",
+        "Send date and promise"
+      ],
+      "rows": [
+        [
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "title": "Follow a test reply",
+      "instruction": "Confirm the real reply route. Ask the person on cover to find the test and explain what they can do next.",
+      "headers": [
+        "Where it arrived",
+        "Cover and action they can take"
+      ],
+      "rows": [
+        [
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "title": "Make the call",
+      "instruction": "Keep the invitation, give a staffed route or wait. Assign existing replies and check the restart date.",
+      "headers": [
+        "Decision and owner",
+        "Open replies and next check"
+      ],
+      "rows": [
+        [
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "example": {
+    "heading": "A shop needs help with duplicate labels",
+    "label": "Fictional example. The portal accepts order details securely.",
+    "headers": [
+      "Invitation",
+      "Test result",
+      "Decision"
+    ],
+    "rows": [
+      [
+        "Reply with an order example.",
+        "Owner away. Portal staffed.",
+        "Link to Returns. Assign old replies."
+      ]
+    ],
+    "interpretation": "The customer can reach the team that can investigate the order."
+  },
+  "prompt": "Email and request [ ]\nReply route and person on duty [ ]\nDecision and existing replies [ ]\nOwner and review date [ ]",
+  "next_action": "Confirm the next send reflects your decision. Keep required notices on time and verify the help route.",
+  "methodology": "Use permitted test accounts only. Keep customer details in the approved system.",
+  "article_url": "https://churnisdead.com/newsletter/holiday-reply-test"
+}
