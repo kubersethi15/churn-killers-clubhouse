@@ -1,5 +1,14 @@
 [
   {
+    "id": "static-holiday-reply-test",
+    "title": "“Just Reply” Is a Big Promise at Christmas",
+    "slug": "holiday-reply-test",
+    "excerpt": "A customer replies to your offer of help and gets your holiday auto-reply. Follow one message all the way to the person who can act on it.",
+    "published_date": "2026-12-22T07:00:00+00:00",
+    "read_time": "7 min read",
+    "category": "Customer Success Operations"
+  },
+  {
     "id": "static-service-credit-checkpoint",
     "title": "Your Customer Might Be Owed a Credit. Would You Tell Them?",
     "slug": "service-credit-checkpoint",

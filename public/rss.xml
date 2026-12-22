@@ -6,8 +6,16 @@
     <description>Weekly CS frameworks for enterprise Customer Success leaders. Hard truths, tactical plays, and downloadable playbooks.</description>
     <language>en</language>
     <managingEditor>kuber@churnisdead.com (Kuber Sethi)</managingEditor>
-    <lastBuildDate>Mon, 21 Dec 2026 00:18:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:52:04 +0000</lastBuildDate>
     <atom:link href="https://churnisdead.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>“Just Reply” Is a Big Promise at Christmas</title>
+      <link>https://churnisdead.com/newsletter/holiday-reply-test</link>
+      <guid isPermaLink="true">https://churnisdead.com/newsletter/holiday-reply-test</guid>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
+      <description>A customer replies to your offer of help and gets your holiday auto-reply. Follow one message all the way to the person who can act on it.</description>
+      <category>Customer Success Operations</category>
+    </item>
     <item>
       <title>Your Customer Might Be Owed a Credit. Would You Tell Them?</title>
       <link>https://churnisdead.com/newsletter/service-credit-checkpoint</link>
@@ -159,14 +167,6 @@
       <pubDate>Tue, 07 Jul 2026 08:00:00 +0000</pubDate>
       <description>The fastest NRR in your portfolio this year isn't in your expansion pipeline. It's in your filing cabinet, in the escalator clause nobody enforced.</description>
       <category>Revenue</category>
-    </item>
-    <item>
-      <title>The Two-Vendor Trick: How CS Platforms Quietly Became Org Charts You Can't Edit</title>
-      <link>https://churnisdead.com/newsletter/cs-platform-org-chart-you-cant-edit</link>
-      <guid isPermaLink="true">https://churnisdead.com/newsletter/cs-platform-org-chart-you-cant-edit</guid>
-      <pubDate>Tue, 30 Jun 2026 08:00:00 +0000</pubDate>
-      <description>You bought a CS platform to operationalize your strategy. Instead it operationalized the vendor's. Here's how to find out which decisions you never actually made.</description>
-      <category>Operations</category>
     </item>
   </channel>
 </rss>

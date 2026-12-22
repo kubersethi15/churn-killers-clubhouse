@@ -170,6 +170,16 @@
     "published_date": "2026-06-30T08:00:00+00:00"
   },
   {
+    "id": "pdf-holiday_reply_test_churnisdead",
+    "title": "The Holiday Reply Test",
+    "description": "A one-page test for following a customer reply over the break and deciding whether to send, redirect or wait.",
+    "pdf_path": "/pdfs/Holiday_Reply_Test_ChurnIsDead.pdf",
+    "notion_link": null,
+    "newsletter_slug": "holiday-reply-test",
+    "newsletter_title": "\u201cJust Reply\u201d Is a Big Promise at Christmas",
+    "published_date": "2026-12-22T07:00:00+00:00"
+  },
+  {
     "id": "pdf-intervention_trigger_ledger_churnisdead",
     "title": "The Intervention Trigger Ledger",
     "description": "A practical record for turning one observed customer change into a bounded, actionable and reviewable intervention rule.",
