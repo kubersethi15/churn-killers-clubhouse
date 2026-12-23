@@ -1,3 +1,5 @@
+import { Ornaments, useHoliday } from "@/components/Holiday";
+import { cn } from "@/lib/utils";
 import React from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
@@ -11,13 +13,14 @@ type NewsletterHeaderProps = {
 };
 
 const NewsletterHeader = ({ newsletter, loading, error, formatDate }: NewsletterHeaderProps) => {
+  const holiday = useHoliday();
   const displayCategory = newsletter?.slug === "digital-cs-coverage-silence"
     ? "Digital Customer Success"
     : newsletter?.category;
 
   return (
-    <section className="editorial-grid-dark relative overflow-hidden border-b border-white/15 bg-navy-dark pb-14 pt-28 text-white md:pb-20 md:pt-40">
-      <div className="signal-orbit opacity-30" aria-hidden="true" />
+    <section className={cn("editorial-grid-dark relative overflow-hidden border-b border-white/15 bg-navy-dark pb-14 pt-28 text-white md:pb-20 md:pt-40", holiday && "cid-holiday cid-holiday-issue")}>
+      {holiday ? <Ornaments /> : <div className="signal-orbit opacity-30" aria-hidden="true" />}
       <div className="container mx-auto px-4 md:px-6">
         <div className="relative mx-auto max-w-[1100px]">
           {/* Back link */}
@@ -47,7 +50,7 @@ const NewsletterHeader = ({ newsletter, loading, error, formatDate }: Newsletter
           ) : newsletter ? (
             <div>
               {displayCategory && (
-                <span className="mb-5 block text-[10px] font-black uppercase tracking-[0.24em] text-red-400">
+                <span className={cn("mb-5 block text-[10px] font-black uppercase tracking-[0.24em]", holiday ? "text-[#ffda90]" : "text-red-400")}>
                   {displayCategory}
                 </span>
               )}

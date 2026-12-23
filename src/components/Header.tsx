@@ -13,6 +13,7 @@ import NewsletterForm from "./NewsletterForm";
 import ContactDialog from "./ContactDialog";
 import { useAuth } from "@/contexts/AuthContext";
 import { User, LogOut, ChevronDown } from "lucide-react";
+import { useHoliday } from "./Holiday";
 import BrandMark from "@/components/BrandMark";
 
 const Header = () => {
@@ -21,6 +22,7 @@ const Header = () => {
   const [isSubscribeOpen, setIsSubscribeOpen] = useState(false);
   const [isContactOpen, setIsContactOpen] = useState(false);
   const location = useLocation();
+  const holiday = useHoliday();
   const navigate = useNavigate();
   const { user, profile, signOut } = useAuth();
   const onDark = location.pathname === "/" && !isScrolled && !isMenuOpen;
@@ -65,7 +67,7 @@ const Header = () => {
 
   return (
     <header 
-      className={`fixed left-0 right-0 top-0 z-50 border-b transition-all duration-300 ${
+      className={`${holiday ? "cid-season-rule" : ""} fixed left-0 right-0 top-0 z-50 border-b transition-all duration-300 ${
         onDark
           ? "border-white/15 bg-navy-dark/10 py-4 text-white backdrop-blur-sm"
           : "border-gray-200 bg-white/95 py-2.5 text-navy-dark shadow-sm backdrop-blur-xl"
