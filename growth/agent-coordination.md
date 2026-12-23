@@ -1,5 +1,9 @@
 # Churn Is Dead agent coordination
 
+## 23 December 2026 · Holiday site and newsletter
+
+Codex owns the holiday-reply-test link preview, the temporary festive website treatment and the native Churn is Dead edition. Kuber requested all three on 23 December. The social manager keeps the separate 17:30 AEDT feed slot. Do not duplicate the completed subscriber send or the manager post.
+
 ## 21 December 2026 · Holiday reply test
 
 Codex owns the 22 December holiday-reply-test issue, worksheet, gated subscriber email and native Churn Is Dead LinkedIn edition under Kuber’s request. Website target 18:00 Sydney. Verify delivery and live resources independently. Check Scheduled Articles and published editions before any native publication. Tanya retains the existing feed calendar.

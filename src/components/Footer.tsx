@@ -2,10 +2,13 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import ContactDialog from "@/components/ContactDialog";
+import { useHoliday } from "./Holiday";
+import { cn } from "@/lib/utils";
 import BrandMark from "@/components/BrandMark";
 
 const Footer = () => {
   const [isContactOpen, setIsContactOpen] = useState(false);
+  const holiday = useHoliday();
   const currentYear = new Date().getFullYear();
 
   const links = [
@@ -20,7 +23,7 @@ const Footer = () => {
 
   return (
     <>
-      <footer className="editorial-grid-dark border-t border-white/15 bg-navy-dark py-12 text-white md:py-16">
+      <footer className={cn("editorial-grid-dark border-t border-white/15 bg-navy-dark py-12 text-white md:py-16", holiday && "cid-holiday")}>
         <div className="container mx-auto px-4 md:px-6">
           <div className="mx-auto max-w-[1280px]">
             <div className="grid gap-12 border-b border-white/20 pb-12 lg:grid-cols-[1fr_1fr]">
@@ -39,7 +42,7 @@ const Footer = () => {
             </div>
             <div className="flex flex-col gap-3 pt-6 font-mono text-[10px] uppercase tracking-[0.16em] text-white/35 sm:flex-row sm:items-center sm:justify-between">
               <span>© {currentYear} Churn Is Dead</span>
-              <span>Independent. Direct. Useful.</span>
+              <span>{holiday ? "Happy holidays from Churn Is Dead" : "Independent. Direct. Useful."}</span>
             </div>
           </div>
         </div>

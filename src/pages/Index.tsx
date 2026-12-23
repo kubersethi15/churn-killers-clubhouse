@@ -3,6 +3,8 @@ import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ArrowDownRight, ArrowRight } from "lucide-react";
 import { format } from "date-fns";
+import { useHoliday, HolidayGreeting } from "@/components/Holiday";
+import { cn } from "@/lib/utils";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import NewsletterForm from "@/components/NewsletterForm";
@@ -45,6 +47,7 @@ const Index = () => {
   const [recentNewsletters, setRecentNewsletters] = useState<Newsletter[]>([]);
   const [loading, setLoading] = useState(true);
   const reduceMotion = useReducedMotion();
+  const holiday = useHoliday();
 
   useEffect(() => {
     import("@/utils/seoMeta").then(({ applyRouteSeo }) =>
@@ -90,8 +93,8 @@ const Index = () => {
     <div className="min-h-screen bg-[#f3efe7] text-navy-dark">
       <Header />
       <main id="main-content">
-        <section className="editorial-grid relative min-h-[820px] overflow-hidden bg-navy-dark pb-12 pt-28 text-white md:min-h-[900px] md:pb-16 md:pt-36">
-          <div className="signal-orbit" aria-hidden="true" />
+        <section className={cn("editorial-grid relative min-h-[820px] overflow-hidden bg-navy-dark pb-12 pt-28 text-white md:min-h-[900px] md:pb-16 md:pt-36", holiday && "cid-holiday")}>
+          {!holiday && <div className="signal-orbit" aria-hidden="true" />}
           <div className="container relative z-10 mx-auto px-4 md:px-6">
             <div className="mx-auto max-w-[1280px]">
               <motion.div {...reveal} className="flex items-center justify-between border-b border-white/20 pb-4 text-[10px] font-bold uppercase tracking-[0.24em] text-white/60 md:text-xs">
@@ -100,6 +103,7 @@ const Index = () => {
               </motion.div>
 
               <div className="relative py-12 md:py-16">
+                {holiday ? <HolidayGreeting /> : <>
                 <motion.p {...reveal} transition={{ ...reveal.transition, delay: 0.08 }} className="mb-7 max-w-xl text-sm font-semibold uppercase tracking-[0.2em] text-red-400">
                   Honest thinking for people doing the work
                 </motion.p>
@@ -109,6 +113,7 @@ const Index = () => {
                   <span className="relative block">that doesn't<span className="hero-strike" aria-hidden="true" /></span>
                   <span className="block pl-[5vw] italic text-red-500 md:pl-[14vw]">sugarcoat it.</span>
                 </motion.h1>
+                </>}
                 <motion.div {...reveal} transition={{ ...reveal.transition, delay: 0.25 }} className="mt-12 grid gap-9 border-t border-white/20 pt-8 lg:grid-cols-[1fr_1.15fr] lg:items-end">
                   <p className="max-w-xl text-lg leading-relaxed text-white/70 md:text-2xl">Every Tuesday: one sharp take, a practical way forward, and something useful for your team.</p>
                   <div className="max-w-xl lg:justify-self-end">
